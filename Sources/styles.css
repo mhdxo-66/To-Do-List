@@ -1,114 +1,106 @@
 body {
-    background-color: #2F2F2F;
-    text-align: center;
-    color: #2B2B2B;
+  background-color: #2f2f2f;
+  text-align: center;
+  color: #2b2b2b;
 }
 
 legend {
-    background-color: white;
-    width: 200px;
-    padding: 5px;
-    border-radius: 10px;
+  background-color: white;
+  width: 200px;
+  padding: 5px;
+  border-radius: 10px;
 }
 
 fieldset {
-    background-color: #A6D5FF;
-    height: 800px;
-    width: 600px;
-    margin: 50px auto;
-    border-radius: 25px;
+  background-color: #a6d5ff;
+  height: 700px;
+  width: 600px;
+  margin: 20px auto;
+  border-radius: 25px;
 }
 
 button {
-    background-color: white;
-    padding: 10px;
-    border-radius: 15px;
-    cursor: pointer;
+  background-color: white;
+  padding: 10px;
+  border-radius: 15px;
+  cursor: pointer;
 }
 
 button:hover {
-    background-color: #e3e1e1;
-    box-shadow: 0 0 10px #c4c4c4;
-
+  background-color: #e3e1e1;
+  box-shadow: 0 0 10px #c4c4c4;
 }
 
 .btn {
-    margin: 20px 5px 10px 5px;
-    border: #e3e1e1
+  margin: 20px 5px 10px 5px;
+  border: #e3e1e1;
 }
 
 ul {
-    list-style: none;
-    height: 560px;
-    overflow-y: auto;
-    margin: 0px;
-    padding: 20px 15px;
+  list-style: none;
+  height: 560px;
+  overflow-y: auto;
+  margin: 0px;
+  padding: 20px 15px;
 }
 
-
 li {
-    word-break: break-word;
-    margin: 10px auto;
-    list-style: none;
-    user-select: none;
-    font-family: Cambria,
-        Cochin,
-        Georgia,
-        Times,
-        'Times New Roman',
-        serif;
-    background-color: white;
-    font-size: 20px;
-    padding: 15px;
-    height: auto;
-    width: auto;
-    border-radius: 15px;
-    text-align: left;
-    line-height: 20px;
+  word-break: break-word;
+  margin: 10px auto;
+  list-style: none;
+  user-select: none;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  background-color: white;
+  font-size: 20px;
+  padding: 15px;
+  height: auto;
+  width: auto;
+  border-radius: 15px;
+  text-align: left;
+  line-height: 20px;
 }
 
 li:hover {
-    box-shadow: 0 0 10px white;
-    cursor: pointer;
-    padding: 15.5px;
+  box-shadow: 0 0 10px white;
+  cursor: pointer;
+  padding: 15.5px;
 }
 
 #rmbtn {
-    background-color: #FC4949;
-    border: #FC4949;
-    color: #e3e1e1;
-    padding: 5px 10px;
-    float: right;
-    margin: 0px 5px;
+  background-color: #fc4949;
+  border: #fc4949;
+  color: #e3e1e1;
+  padding: 5px 10px;
+  float: right;
+  margin: 0px 5px;
 }
 
 #rmbtn:hover {
-    box-shadow: 0 0 5px red;
+  box-shadow: 0 0 5px red;
 }
 
 #dtbtn {
-    background-color: #FFFD8A;
-    border: #FFFD8A;
-    color: #2B2B2B;
-    padding: 5px 10px;
-    margin: 0px 5px 0px 30px;
-    float: right;
+  background-color: #fffd8a;
+  border: #fffd8a;
+  color: #2b2b2b;
+  padding: 5px 10px;
+  margin: 0px 5px 0px 30px;
+  float: right;
 }
 
 #dtbtn:hover {
-    box-shadow: 0 0 10px yellow;
+  box-shadow: 0 0 10px yellow;
 }
 
-@media(max-width: 768px) {
+@media (max-width: 768px) {
+  fieldset {
+    height: 700px;
+    width: auto;
+    border-radius: 25px;
+  }
 
-    fieldset {
-        height: 700px;
-        width: auto;
-        border-radius: 25px;
-    }
-
-    li {
-        margin: 5px auto;
-        width: auto;
-    }
+  li {
+    margin: 5px auto;
+    width: auto;
+  }
 }
